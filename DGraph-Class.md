@@ -1,4 +1,4 @@
-## Class DGraph
+## DGraph Class
 
 This class represents a directional weighted graph that supports a large number of nodes (over 100,000) operations applicable to it based on graph interface.
 Nodes implemented by HashMap (key=node.key value=node_data)
