@@ -5,9 +5,9 @@ Nodes implemented by HashMap (key=node.key value=node_data)
 Edges implemented by HashMap (key=src node key, value= HashMap: key=dst node key, value= edge_data).
 
 **Graph attributes:**    
-- nodes;
-- edges;
-- change;
+- nodes
+- edges
+- change
 
 **Graph operations:**
 - public DGraph()-default constructor.
